@@ -1,16 +1,32 @@
-# testtast_app
 
-A new Flutter project.
+# Тестовое задание
 
-## Getting Started
+При запуске приложения открывается PageView с двумя слайдами, содержащими информацию о приложении и причины купить подписку.
 
-This project is a starting point for a Flutter application.
+![слайд1](https://media.discordapp.net/attachments/884472471053561956/1462115583427346502/image.png?ex=696d04bf&is=696bb33f&hm=a5a6bcdab33fa68c93bb9ddbaabba200d7c11ce943635fafcf53e53220972413&=&format=webp&quality=lossless)
+![слайд2](https://media.discordapp.net/attachments/884472471053561956/1462116487782465774/image.png?ex=696d0597&is=696bb417&hm=fae7cd2e169a8e3021ca1a4415e9968e4639ec3f2ef1c1a14f190aa9a65ea3a4&=&format=webp&quality=lossless)
 
-A few resources to get you started if this is your first Flutter project:
+Далее нас встречает экран с выбором тарифа подписки
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+![экранпокупки](https://media.discordapp.net/attachments/884472471053561956/1462116797590540369/image.png?ex=696d05e1&is=696bb461&hm=89fe6ca19f111cc03d78ea00e8f48d942cb7647eee28165941d0407567834219&=&format=webp&quality=lossless)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+После эмуляции покупки экран сменяется на главную страницу
+
+![главныйэкран](https://media.discordapp.net/attachments/884472471053561956/1462117000510832777/image.png?ex=696d0611&is=696bb491&hm=5316a3baf5be5b6db410e1e3dacf0efe16520d72893afaa05bf55d5ef49bd987&=&format=webp&quality=lossless)
+
+При повторном открытии приложения, в случае, если пользователь подписан, открывается главная страница.
+
+Структура проекта:
+
+![структура](https://cdn.discordapp.com/attachments/884472471053561956/1462117297971007700/image.png?ex=696d0658&is=696bb4d8&hm=55ffe082038d3c8606007e21abd649f6613abd1d6266a9cdde349537871d6186&)
+
+Логика взаимодействия с Shared_preferences и подпиской вынесена в отдельный файл и папку "repository". Отображаемые страницы находятся в папке "screens".
+
+# Что улучшил бы:
+
+- Рефакторинг кода под паттерн BLoC.
+- Улучшение дизайна
+
+# Почему не сделал проект сразу под паттерном BLoC:
+
+Паттерн BLoC является хорошим решением для опитимизации кода и визуальной простоты чтения. Но если проект маленький, файлов и кода в нем немного, то BLoC лишь займет больше пространства и запутает читателя. Тем более паттерн BLoC изначально требует больше времени на разработку за счет создания множества папок и разделения логики и визуала.
